@@ -2,7 +2,7 @@
 
 # Demo Video
 
-[Watch Demo Video]((https://drive.google.com/file/d/1cof52_4NaRmo2ulrCmlbArymT5vHVkZn/view?usp=drive_link))
+[Watch Demo Video](https://drive.google.com/file/d/1cof52_4NaRmo2ulrCmlbArymT5vHVkZn/view?usp=drive_link)
 
 ## Overview
 
